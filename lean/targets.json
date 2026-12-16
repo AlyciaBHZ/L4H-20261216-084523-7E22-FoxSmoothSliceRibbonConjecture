@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "9103e85b3a1ae6d24644c9918094c11e0069737734d71d22a36224b76de5ad75",
-      "source": {
-        "revision": "13d5a0c342110f42e1fc38d9e088e4ec5481514d",
-        "path": "README.md",
-        "sha256": "5376e18eb996839d9a5a3f845cc0d8ec78141b78ffbe874634f69fa2f78fe37c",
-        "authors": [
-          "Ralph H. Fox"
-        ],
-        "locator": "Open Problem Garden, node 37129, Conjecture",
-        "prior_credit": "The Garden credits Ralph H. Fox and cites his 1962 paper. Lecuona states the smooth conjecture. We use the radial definition of ribbon from Gompf, Scharlemann and Thompson."
-      },
       "reading": {
         "en": {
           "statement": "Suppose a smooth knot $K\\subset S^3$ bounds a smooth properly embedded disk in the standard closed ball $B^4$. Must it bound such a disk on which the squared radial function is Morse in the interior and has no interior local maximum?",
@@ -35,7 +23,43 @@
           "title": "Fox 的光滑切片结与带结猜想",
           "value": "一个结若界定光滑切片圆盘，是否也界定带结圆盘？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At the boundary the squared radius is one with nonzero derivative, expressing transversality. The no-maximum condition applies only to the open disk. At a point mapped to the origin, squared distance is smooth and has positive definite Hessian because the derivative of the embedding is injective.",
+        "correspondence": {
+          "conclusion": "One can change the spanning disk, keeping its boundary image. At each interior critical point the Hessian as a map to the dual is injective, hence nonsingular in dimension two. Every interior local maximum is critical by differentiability, so excluding maxima there excludes all interior maxima.",
+          "correspondence": "A boundary parametrization is an embedding of the circle because the disk is embedded. Quantifying over sets with a spanning disk therefore already enforces the knot condition. The conclusion imposes no isotopy between the original disk and the witness.",
+          "definitions": "A smooth parametrization up to the boundary extends locally across it. A smooth partition of unity combines the local extensions in Euclidean space, and a cutoff equal to one near the compact disk extends the map to the plane. No embedding condition is imposed outside the disk. Squared distance is a smooth radial height, strictly increasing with radius away from zero.",
+          "hypotheses": "Injectivity on the compact disk and injectivity of the differential there give a smooth embedding. Interior points lie in the open four-ball. The boundary is precisely the preimage of the unit sphere on the disk, and its image is the given knot.",
+          "reviewer": "site-review-FHWP8VXORfdD1RG-miOdX65TmWj8l9Aowg609_3MVho",
+          "scope": "Smooth knots and smooth proper disks in the standard ball. Neither topologically locally flat disks nor disks in an arbitrary homology ball are allowed.",
+          "source_statement": "Suppose a smooth knot $K\\subset S^3$ bounds a smooth properly embedded disk in the standard closed ball $B^4$. Must it bound such a disk on which the squared radial function is Morse in the interior and has no interior local maximum?"
+        },
+        "dependencies": "Euclidean space with its inner product, Fréchet derivatives over the reals and local maxima. The radial formulation follows Section 8 of Gompf, Scharlemann and Thompson.",
+        "domains": "A knot is represented by its image in the unit sphere in real four-space. The parameter disk is the closed unit disk in the Euclidean plane.",
+        "evidence": {
+          "audit_sha256": "2b621ca4406fa3883cf6291daf5b282954df3fc09dec2fd1b70d6753a90e7ff1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "64d1a19eee9f9e9acb00ba41bf4a92c147d2304d5c35c74b06ca70a49016d185"
+        },
+        "nonvacuity": "The standard coordinate disk spanning the equatorial unknot has squared radius equal to the sum of the two coordinate squares. Its only critical point is a nondegenerate minimum.",
+        "preparer": "site-publication-13d5a0c342110f42e1fc38d9e088e4ec5481514d",
+        "reviewer": "site-review-FHWP8VXORfdD1RG-miOdX65TmWj8l9Aowg609_3MVho",
+        "source_sha256": "5376e18eb996839d9a5a3f845cc0d8ec78141b78ffbe874634f69fa2f78fe37c",
+        "target_digest": "9103e85b3a1ae6d24644c9918094c11e0069737734d71d22a36224b76de5ad75"
+      },
+      "source": {
+        "authors": [
+          "Ralph H. Fox"
+        ],
+        "locator": "Open Problem Garden, node 37129, Conjecture",
+        "path": "README.md",
+        "prior_credit": "The Garden credits Ralph H. Fox and cites his 1962 paper. Lecuona states the smooth conjecture. We use the radial definition of ribbon from Gompf, Scharlemann and Thompson.",
+        "revision": "13d5a0c342110f42e1fc38d9e088e4ec5481514d",
+        "sha256": "5376e18eb996839d9a5a3f845cc0d8ec78141b78ffbe874634f69fa2f78fe37c"
+      },
+      "state": "ready",
+      "target_digest": "9103e85b3a1ae6d24644c9918094c11e0069737734d71d22a36224b76de5ad75"
     }
   }
 }

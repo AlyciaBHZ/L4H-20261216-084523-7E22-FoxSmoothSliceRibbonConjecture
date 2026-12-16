@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "圆周上高度等于一，边界横截条件排除径向导数全零。莫尔斯条件只用于开圆盘内部。",
+      "clause": "knot",
+      "conclusion": "对同一边界像给出新的切片盘，其内部临界点 Hessian 单射且无局部极大值，符合径向带结条件。",
+      "definitions": "以闭二维单位圆盘为参数域，四维单位球为值域。径向高度取范数平方，故在穿过原点时仍光滑。",
+      "dependencies": "圆盘紧致性将连续单射变成到像的同胚。Hessian 是二维空间到其对偶的线性算子，单射等价于非奇异。",
+      "hypotheses": "全域光滑性、闭盘上的单射性和导数单射性给出光滑嵌入。内部在开球内，边界高度导数非零给出横截性。",
+      "nonvacuity": "标准等距平面嵌入给出大圆平凡结的切片盘，原点是唯一临界点且为非退化极小值。",
+      "quantifiers": "量化四维欧氏空间的子集 K。存在嵌入圆盘的前提使任一满足前提的 K 自动成为其边界圆的光滑嵌入像。",
+      "scope_and_credit": "原问归于 Fox。Lecuona 的引言界定光滑切片性，Gompf、Scharlemann 和 Thompson 第 8 节给出径向带结表述。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "圆周上高度等于一，边界横截条件排除径向导数全零。莫尔斯条件只用于开圆盘内部。",
+      "clause": "sphere",
+      "conclusion": "对同一边界像给出新的切片盘，其内部临界点 Hessian 单射且无局部极大值，符合径向带结条件。",
+      "definitions": "以闭二维单位圆盘为参数域，四维单位球为值域。径向高度取范数平方，故在穿过原点时仍光滑。",
+      "dependencies": "圆盘紧致性将连续单射变成到像的同胚。Hessian 是二维空间到其对偶的线性算子，单射等价于非奇异。",
+      "hypotheses": "全域光滑性、闭盘上的单射性和导数单射性给出光滑嵌入。内部在开球内，边界高度导数非零给出横截性。",
+      "nonvacuity": "标准等距平面嵌入给出大圆平凡结的切片盘，原点是唯一临界点且为非退化极小值。",
+      "quantifiers": "原盘和新盘都对参数圆周上的每一点施加单位范数约束，故边界像完全位于三维单位球面。",
+      "scope_and_credit": "原问归于 Fox。Lecuona 的引言界定光滑切片性，Gompf、Scharlemann 和 Thompson 第 8 节给出径向带结表述。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "圆周上高度等于一，边界横截条件排除径向导数全零。莫尔斯条件只用于开圆盘内部。",
+      "clause": "boundary",
+      "conclusion": "对同一边界像给出新的切片盘，其内部临界点 Hessian 单射且无局部极大值，符合径向带结条件。",
+      "definitions": "以闭二维单位圆盘为参数域，四维单位球为值域。径向高度取范数平方，故在穿过原点时仍光滑。",
+      "dependencies": "圆盘紧致性将连续单射变成到像的同胚。Hessian 是二维空间到其对偶的线性算子，单射等价于非奇异。",
+      "hypotheses": "全域光滑性、闭盘上的单射性和导数单射性给出光滑嵌入。内部在开球内，边界高度导数非零给出横截性。",
+      "nonvacuity": "标准等距平面嵌入给出大圆平凡结的切片盘，原点是唯一临界点且为非退化极小值。",
+      "quantifiers": "对 K 的量化在两个圆盘见证之外，故结论见证的边界必须是前提中同一个 K。",
+      "scope_and_credit": "原问归于 Fox。Lecuona 的引言界定光滑切片性，Gompf、Scharlemann 和 Thompson 第 8 节给出径向带结表述。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "圆周上高度等于一，边界横截条件排除径向导数全零。莫尔斯条件只用于开圆盘内部。",
+      "clause": "slice",
+      "conclusion": "对同一边界像给出新的切片盘，其内部临界点 Hessian 单射且无局部极大值，符合径向带结条件。",
+      "definitions": "以闭二维单位圆盘为参数域，四维单位球为值域。径向高度取范数平方，故在穿过原点时仍光滑。",
+      "dependencies": "圆盘紧致性将连续单射变成到像的同胚。Hessian 是二维空间到其对偶的线性算子，单射等价于非奇异。",
+      "hypotheses": "全域光滑性、闭盘上的单射性和导数单射性给出光滑嵌入。内部在开球内，边界高度导数非零给出横截性。",
+      "nonvacuity": "标准等距平面嵌入给出大圆平凡结的切片盘，原点是唯一临界点且为非退化极小值。",
+      "quantifiers": "前提对整个闭二维圆盘的光滑参数化作存在量化，保留所有满足光滑切片条件的边界结。",
+      "scope_and_credit": "原问归于 Fox。Lecuona 的引言界定光滑切片性，Gompf、Scharlemann 和 Thompson 第 8 节给出径向带结表述。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "圆周上高度等于一，边界横截条件排除径向导数全零。莫尔斯条件只用于开圆盘内部。",
+      "clause": "disk",
+      "conclusion": "对同一边界像给出新的切片盘，其内部临界点 Hessian 单射且无局部极大值，符合径向带结条件。",
+      "definitions": "以闭二维单位圆盘为参数域，四维单位球为值域。径向高度取范数平方，故在穿过原点时仍光滑。",
+      "dependencies": "圆盘紧致性将连续单射变成到像的同胚。Hessian 是二维空间到其对偶的线性算子，单射等价于非奇异。",
+      "hypotheses": "全域光滑性、闭盘上的单射性和导数单射性给出光滑嵌入。内部在开球内，边界高度导数非零给出横截性。",
+      "nonvacuity": "标准等距平面嵌入给出大圆平凡结的切片盘，原点是唯一临界点且为非退化极小值。",
+      "quantifiers": "结论另行存在量化参数化 g。原切片盘可以有局部极大值，新的见证仍须具有相同边界像。",
+      "scope_and_credit": "原问归于 Fox。Lecuona 的引言界定光滑切片性，Gompf、Scharlemann 和 Thompson 第 8 节给出径向带结表述。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "圆周上高度等于一，边界横截条件排除径向导数全零。莫尔斯条件只用于开圆盘内部。",
+      "clause": "morse",
+      "conclusion": "对同一边界像给出新的切片盘，其内部临界点 Hessian 单射且无局部极大值，符合径向带结条件。",
+      "definitions": "以闭二维单位圆盘为参数域，四维单位球为值域。径向高度取范数平方，故在穿过原点时仍光滑。",
+      "dependencies": "圆盘紧致性将连续单射变成到像的同胚。Hessian 是二维空间到其对偶的线性算子，单射等价于非奇异。",
+      "hypotheses": "全域光滑性、闭盘上的单射性和导数单射性给出光滑嵌入。内部在开球内，边界高度导数非零给出横截性。",
+      "nonvacuity": "标准等距平面嵌入给出大圆平凡结的切片盘，原点是唯一临界点且为非退化极小值。",
+      "quantifiers": "对开参数圆盘的所有点量化。仅在径向高度的一阶导数等于零时检查 Hessian。",
+      "scope_and_credit": "原问归于 Fox。Lecuona 的引言界定光滑切片性，Gompf、Scharlemann 和 Thompson 第 8 节给出径向带结表述。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "圆周上高度等于一，边界横截条件排除径向导数全零。莫尔斯条件只用于开圆盘内部。",
+      "clause": "maximum",
+      "conclusion": "对同一边界像给出新的切片盘，其内部临界点 Hessian 单射且无局部极大值，符合径向带结条件。",
+      "definitions": "以闭二维单位圆盘为参数域，四维单位球为值域。径向高度取范数平方，故在穿过原点时仍光滑。",
+      "dependencies": "圆盘紧致性将连续单射变成到像的同胚。Hessian 是二维空间到其对偶的线性算子，单射等价于非奇异。",
+      "hypotheses": "全域光滑性、闭盘上的单射性和导数单射性给出光滑嵌入。内部在开球内，边界高度导数非零给出横截性。",
+      "nonvacuity": "标准等距平面嵌入给出大圆平凡结的切片盘，原点是唯一临界点且为非退化极小值。",
+      "quantifiers": "对所有内部临界点否定局部极大值。光滑函数的内部极大值必临界，因此这一限制覆盖全部内部极大值。",
+      "scope_and_credit": "原问归于 Fox。Lecuona 的引言界定光滑切片性，Gompf、Scharlemann 和 Thompson 第 8 节给出径向带结表述。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "64d1a19eee9f9e9acb00ba41bf4a92c147d2304d5c35c74b06ca70a49016d185",
+  "repository": "lean4human/L4H-20261216-084523-7E22-FoxSmoothSliceRibbonConjecture",
+  "reviewer_operation": "site-review-FHWP8VXORfdD1RG-miOdX65TmWj8l9Aowg609_3MVho",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "归档 Conjecture 处只有一个一般问题，讨论段链接的切片性和带结性正分别构成前件和后件。目标对任一具有光滑横截切片盘的边界结要求另一个具有相同边界的径向莫尔斯盘，并排除全部内部极大值。完整保留源问题的对象、两个存在见证的依赖关系以及光滑范畴。",
+  "source_digest": "5376e18eb996839d9a5a3f845cc0d8ec78141b78ffbe874634f69fa2f78fe37c",
+  "target_id": "proposition"
+}
