@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a knot",
+      "id": "knot",
+      "lean_fragment": "∀ K : Set Space37129",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ S^3 $",
+      "id": "sphere",
+      "lean_fragment": "‖f x‖ = 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a knot",
+      "id": "boundary",
+      "lean_fragment": "f '' (Metric.sphere 0 1) = K",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "which is slice",
+      "id": "slice",
+      "lean_fragment": "∃ f, bounds37129 K f",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a ribbon knot",
+      "id": "disk",
+      "lean_fragment": "∃ g, bounds37129 K g ∧ ribbon37129 g",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "ribbon knot",
+      "id": "morse",
+      "lean_fragment": "Function.Injective (fderiv ℝ (fderiv ℝ (height37129 f)) x)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "ribbon",
+      "id": "maximum",
+      "lean_fragment": "¬ IsLocalMax (height37129 f) x",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-13d5a0c342110f42e1fc38d9e088e4ec5481514d",
+  "reading": {
+    "en": {
+      "contribution": "Does a smooth slice disk guarantee a ribbon disk for the same boundary knot?",
+      "credit": "The Garden credits Ralph H. Fox and cites his 1962 paper. Lecuona states the smooth conjecture. We use the radial definition of ribbon from Gompf, Scharlemann and Thompson.",
+      "motivation": "A nondegenerate critical point can still be a maximum. The remaining issue is whether one can find a disk without such maxima.",
+      "statement": "Suppose a smooth knot $K\\subset S^3$ bounds a smooth properly embedded disk in the standard closed ball $B^4$. Must it bound such a disk on which the squared radial function is Morse in the interior and has no interior local maximum?",
+      "title": "Fox’s smooth slice-ribbon conjecture"
+    },
+    "zh": {
+      "contribution": "一个结若界定光滑切片圆盘，是否也界定带结圆盘？",
+      "credit": "题库将该猜想归于 Ralph H. Fox，并引用他在 1962 年发表的文章。Lecuona 明确给出了光滑版本。此处采用 Gompf、Scharlemann 和 Thompson 的径向定义。",
+      "motivation": "非退化临界点仍可能是极大值点。问题在于能否找到一张没有内部极大值的圆盘。",
+      "statement": "若光滑结 $K\\subset S^3$ 在标准闭四维球 $B^4$ 中界定一张光滑嵌入且与球面横截相交的切片圆盘，它能否界定一张这样的圆盘，使径向距离的平方在圆盘内部是莫尔斯函数且没有局部极大值？",
+      "title": "Fox 的光滑切片结与带结猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-084523-7E22-FoxSmoothSliceRibbonConjecture",
+  "review_scope": {
+    "boundary_cases": "At the boundary the squared radius is one with nonzero derivative, expressing transversality. The no-maximum condition applies only to the open disk. At a point mapped to the origin, squared distance is smooth and has positive definite Hessian because the derivative of the embedding is injective.",
+    "correspondence": {
+      "conclusion": "One can change the spanning disk, keeping its boundary image. At each interior critical point the Hessian as a map to the dual is injective, hence nonsingular in dimension two. Every interior local maximum is critical by differentiability, so excluding maxima there excludes all interior maxima.",
+      "correspondence": "A boundary parametrization is an embedding of the circle because the disk is embedded. Quantifying over sets with a spanning disk therefore already enforces the knot condition. The conclusion imposes no isotopy between the original disk and the witness.",
+      "definitions": "A smooth parametrization up to the boundary extends locally across it. A smooth partition of unity combines the local extensions in Euclidean space, and a cutoff equal to one near the compact disk extends the map to the plane. No embedding condition is imposed outside the disk. Squared distance is a smooth radial height, strictly increasing with radius away from zero.",
+      "hypotheses": "Injectivity on the compact disk and injectivity of the differential there give a smooth embedding. Interior points lie in the open four-ball. The boundary is precisely the preimage of the unit sphere on the disk, and its image is the given knot.",
+      "reviewer": "site-review-FHWP8VXORfdD1RG-miOdX65TmWj8l9Aowg609_3MVho",
+      "scope": "Smooth knots and smooth proper disks in the standard ball. Neither topologically locally flat disks nor disks in an arbitrary homology ball are allowed.",
+      "source_statement": "Suppose a smooth knot $K\\subset S^3$ bounds a smooth properly embedded disk in the standard closed ball $B^4$. Must it bound such a disk on which the squared radial function is Morse in the interior and has no interior local maximum?"
+    },
+    "dependencies": "Euclidean space with its inner product, Fréchet derivatives over the reals and local maxima. The radial formulation follows Section 8 of Gompf, Scharlemann and Thompson.",
+    "domains": "A knot is represented by its image in the unit sphere in real four-space. The parameter disk is the closed unit disk in the Euclidean plane.",
+    "nonvacuity": "The standard coordinate disk spanning the equatorial unknot has squared radius equal to the sum of the two coordinate squares. Its only critical point is a nondegenerate minimum.",
+    "preparer": "site-publication-13d5a0c342110f42e1fc38d9e088e4ec5481514d",
+    "reviewer": "site-review-FHWP8VXORfdD1RG-miOdX65TmWj8l9Aowg609_3MVho",
+    "source_sha256": "5376e18eb996839d9a5a3f845cc0d8ec78141b78ffbe874634f69fa2f78fe37c",
+    "target_digest": "9103e85b3a1ae6d24644c9918094c11e0069737734d71d22a36224b76de5ad75"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ralph H. Fox"
+    ],
+    "locator": "Open Problem Garden, node 37129, Conjecture",
+    "path": "README.md",
+    "prior_credit": "The Garden credits Ralph H. Fox and cites his 1962 paper. Lecuona states the smooth conjecture. We use the radial definition of ribbon from Gompf, Scharlemann and Thompson.",
+    "revision": "13d5a0c342110f42e1fc38d9e088e4ec5481514d",
+    "sha256": "5376e18eb996839d9a5a3f845cc0d8ec78141b78ffbe874634f69fa2f78fe37c"
+  },
+  "source_digest": "5376e18eb996839d9a5a3f845cc0d8ec78141b78ffbe874634f69fa2f78fe37c",
+  "sources": {
+    "README.md": {
+      "sha256": "5376e18eb996839d9a5a3f845cc0d8ec78141b78ffbe874634f69fa2f78fe37c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.InnerProductSpace.PiL2\nimport Mathlib.Analysis.Calculus.ContDiff.Defs\nimport Mathlib.Analysis.Calculus.LocalExtr.Basic\n\nopen scoped ContDiff\n\nabbrev Plane37129 := EuclideanSpace ℝ (Fin 2)\nabbrev Space37129 := EuclideanSpace ℝ (Fin 4)\n\nnoncomputable def height37129 (f : Plane37129 → Space37129) (x : Plane37129) : ℝ :=\n  ‖f x‖ ^ 2\n\ndef bounds37129 (K : Set Space37129) (f : Plane37129 → Space37129) : Prop :=\n  ContDiff ℝ ∞ f ∧\n  Set.InjOn f (Metric.closedBall 0 1) ∧\n  (∀ x, ‖x‖ ≤ 1 → Function.Injective (fderiv ℝ f x)) ∧\n  (∀ x, ‖x‖ < 1 → ‖f x‖ < 1) ∧\n  (∀ x, ‖x‖ = 1 → ‖f x‖ = 1 ∧ fderiv ℝ (height37129 f) x ≠ 0) ∧\n  f '' (Metric.sphere 0 1) = K\n\ndef ribbon37129 (f : Plane37129 → Space37129) : Prop :=\n  ∀ x, ‖x‖ < 1 → fderiv ℝ (height37129 f) x = 0 →\n    Function.Injective (fderiv ℝ (fderiv ℝ (height37129 f)) x) ∧\n    ¬ IsLocalMax (height37129 f) x\n\ndef wishpool_target_prop : Prop :=\n  ∀ K : Set Space37129, (∃ f, bounds37129 K f) →\n    ∃ g, bounds37129 K g ∧ ribbon37129 g",
+    "state": "preparing",
+    "target_digest": "9103e85b3a1ae6d24644c9918094c11e0069737734d71d22a36224b76de5ad75"
+  },
+  "target_id": "proposition"
+}
