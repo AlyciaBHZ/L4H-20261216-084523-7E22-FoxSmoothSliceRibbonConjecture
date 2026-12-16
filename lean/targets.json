@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-084523-7E22-FoxSmoothSliceRibbonConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9103e85b3a1ae6d24644c9918094c11e0069737734d71d22a36224b76de5ad75",
+      "source": {
+        "revision": "13d5a0c342110f42e1fc38d9e088e4ec5481514d",
+        "path": "README.md",
+        "sha256": "5376e18eb996839d9a5a3f845cc0d8ec78141b78ffbe874634f69fa2f78fe37c",
+        "authors": [
+          "Ralph H. Fox"
+        ],
+        "locator": "Open Problem Garden, node 37129, Conjecture",
+        "prior_credit": "The Garden credits Ralph H. Fox and cites his 1962 paper. Lecuona states the smooth conjecture. We use the radial definition of ribbon from Gompf, Scharlemann and Thompson."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose a smooth knot $K\\subset S^3$ bounds a smooth properly embedded disk in the standard closed ball $B^4$. Must it bound such a disk on which the squared radial function is Morse in the interior and has no interior local maximum?",
+          "title": "Fox’s smooth slice-ribbon conjecture",
+          "value": "Does a smooth slice disk guarantee a ribbon disk for the same boundary knot?"
+        },
+        "zh": {
+          "statement": "若光滑结 $K\\subset S^3$ 在标准闭四维球 $B^4$ 中界定一张光滑嵌入且与球面横截相交的切片圆盘，它能否界定一张这样的圆盘，使径向距离的平方在圆盘内部是莫尔斯函数且没有局部极大值？",
+          "title": "Fox 的光滑切片结与带结猜想",
+          "value": "一个结若界定光滑切片圆盘，是否也界定带结圆盘？"
+        }
+      }
+    }
+  }
 }
